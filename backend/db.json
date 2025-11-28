@@ -1,0 +1,14 @@
+{
+  "resumes": [
+    {
+      "fullName": "CHANDINI KONDA",
+      "email": "chandini_konda@srmap.edu.in",
+      "phone": "9032787013",
+      "summary": "I am a B.Tech student at SRM University AP, with a strong academic background and hands-on training in C programming and Web Development, completed as part of my college coursework.\n\nCurrently, I am actively engaged in internships to apply my knowledge in real-world scenarios and to start building my industry experience.\n\nOutside of my technical journey, I enjoy traveling, which helps me gain fresh perspectives and fuels my creativity.",
+      "skills": "javascript,react node.js c++ ,c python,DBMS",
+      "education": "SRM UNIVERSITY AP - B-Tech CSE                    2023-2027\nBAPATLA JUNIOR COLLAGE - MPC                    2021-2023\n",
+      "experience": "developed  qr management system with mern stack\nintern at addwise tech innovations \nintern at infosys virtual internship ",
+      "id": 2
+    }
+  ]
+}
